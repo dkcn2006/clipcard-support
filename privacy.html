@@ -100,9 +100,9 @@
       <p>主应用、分享扩展和快捷指令共用本机预览缓存，最多 100 条，可能包含网址、正文、作者和已加载图片。预览成功后，即使取消制卡也可能留下缓存。1.0（9）的缓存自获取起 24 小时失效，读取不续期。应用在启动、回到前台或访问缓存时清理过期文件，未运行时文件可能仍在设备上。旧版（8）没有这项时限。</p>
 
       <h2>打开链接时的网络请求</h2>
-      <p>首次联网生成链接预览前，应用会请你确认。升级到 1.0（9）需重新确认。确认后，设备可直接请求来源网页及其元数据，包括使用 Apple 的链接预览功能和网页公开的 Open Graph 信息。你也可以直接使用文字或截图。有效缓存可能免去重复请求。</p>
+      <p>首次联网生成链接预览前，应用会请你确认。从 1.0（8）升级到（9）需重新确认。1.0（9）通过 Apple 系统链接预览获取标题与配图。设备可能访问来源网站和图片服务。你也可以直接使用文字或截图。</p>
       <p>设备可能跟随短链接跳转，向其他主机请求配图、头像或引用图标。网站和相关服务可收到完整网址及参数、帖子标识、IP 地址和常规请求头。分享链接可能包含非公开访问凭证，请谨慎导入。ClipCard 自行发起的公开预览请求不使用内置浏览器的登录凭据。这项设置不控制系统元数据服务或网站日志。</p>
-      <p>预览 X 帖子时，设备可向 <code>publish.x.com/oembed</code> 发送包含帖子 ID 的通用网址。预览 Instagram 帖子或短视频时，设备可请求原网页和 <code>/embed/captioned/</code> 公开嵌入页面来获取说明和图片。公开可访问不表示你获得了转载许可。请只导入和分享你有权使用的内容，遵守服务条款及署名要求。</p>
+      <p>旧版（8）可请求 X 和 Instagram 的公开嵌入页面。（9）已关闭这两项专用请求。主动打开原网页时仍会访问第三方网站。摘录卡可保留原链接二维码，分享前请确认收件人可以访问相关内容。请遵守来源条款和署名要求。</p>
       <p>使用网页长图或主动打开网页时，内置浏览器可以保存 Cookie、登录状态和其他网站数据，页面也可加载自己的资源。外部服务按各自的隐私与保留规则处理请求。</p>
 
       <h2>翻译与购买</h2>
@@ -152,9 +152,9 @@
       <p>The app, extension and shortcuts share a local cache of up to 100 previews. It may contain URLs, text, authors and downloaded images, even if you cancel after previewing. In 1.0 (9), previews expire 24 hours after retrieval. Viewing one does not extend its lifetime. Expired files are cleaned up at launch, on return to the foreground or during cache access. Files may remain on disk while the app is idle. Build (8) did not have this time limit.</p>
 
       <h2>What happens when you open a link</h2>
-      <p>ClipCard asks before the first online link preview and asks again after upgrading to 1.0 (9). Once you agree, your device can request the source page and metadata, including through Apple’s link previews and the page’s Open Graph tags. You can also use text or screenshots directly. A valid cached preview can avoid a repeat request.</p>
+      <p>ClipCard asks before the first online link preview and again when upgrading from (8) to (9). Build (9) uses Apple LinkPresentation to request a title and image. Your device may contact the source website and image servers. You can also use text or screenshots directly.</p>
       <p>Your device may follow redirects and load images, avatars or citation icons from other hosts. These services can receive the full URL and parameters, post ID, IP address and standard request headers. Use care with links that grant private access. ClipCard’s own public preview requests do not use the built-in browser’s login credentials. This setting does not govern system metadata services or website logs.</p>
-      <p>For X posts, your device can send a generic URL containing the post ID to <code>publish.x.com/oembed</code>. For Instagram posts or reels, it can request the original page and the public <code>/embed/captioned/</code> page for captions and images. Public access does not grant permission to republish. Import and share only content you have rights to use and follow service terms and attribution requirements.</p>
+      <p>Build (8) could request public embeds from X and Instagram. Build (9) disables those dedicated requests. Opening the source page still contacts third-party sites. Excerpt cards can retain the original QR code. Check who can access the link before sharing. Respect source terms and attribution requirements.</p>
       <p>When you open a webpage or capture it, the built-in browser can store cookies, sign-ins and other site data. Pages can load additional resources. External services apply their own privacy and retention policies.</p>
 
       <h2>Translation and purchases</h2>
